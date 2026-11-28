@@ -15,6 +15,8 @@ Er. Rishabh Aryan and Sonam Eyden, "Wind Speed Forecasting Using Quantum Computi
 
 Authors: Rishabh Aryan and Sonam Eyden. Any simplifications in this Python rebuild are noted under Limitations.
 
+**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+
 ## Method · 方法
 
 1. **Classical Encoding Module (CEM):** a Conv1D layer and an LSTM summarize a 24-step multivariate window of SCADA features.
