@@ -15,7 +15,7 @@ Er. Rishabh Aryan and Sonam Eyden, "Wind Speed Forecasting Using Quantum Computi
 
 Authors: Rishabh Aryan and Sonam Eyden. Any simplifications in this Python rebuild are noted under Limitations.
 
-**More publications:** see the [Scholar Profile](https://rishabh-bgp.github.io/scholar-profile/).
+**Author · Scholar Profile:** [Rishabh Aryan](https://rishabh-bgp.github.io/scholar-profile/)
 
 ## Method · 方法
 
